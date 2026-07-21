@@ -1,6 +1,6 @@
 # Email Proxy Microservice (Vercel Serverless)
 
-Standalone Vercel Serverless Email Proxy microservice for English Connect AI.
+Standalone Vercel Serverless Email Proxy microservice.
 Bypasses host outbound SMTP port blocks (e.g. Render) by providing a secure HTTPS POST API endpoint that dispatches transactional emails via Gmail.
 
 ## API Endpoint
@@ -15,8 +15,9 @@ Bypasses host outbound SMTP port blocks (e.g. Render) by providing a secure HTTP
 ```json
 {
   "to": "recipient@example.com",
-  "subject": "Verification Code",
-  "body": "Your OTP code is 123456"
+  "from": "Optional Sender Name <sender@example.com>",
+  "subject": "Notification (Optional - Defaults to 'Notification')",
+  "body": "Your email content body"
 }
 ```
 
