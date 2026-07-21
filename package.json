@@ -1,0 +1,13 @@
+{
+  "name": "email-proxy-microservice",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Vercel Serverless Email Proxy microservice for English Connect AI",
+  "main": "api/send-email.js",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.18"
+  }
+}
