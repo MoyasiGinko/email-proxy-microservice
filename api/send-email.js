@@ -4,8 +4,8 @@ import nodemailer from 'nodemailer'
 const DEFAULT_CONFIG = {
   PROXY_SECRET: 'my-secret-proxy-key-123',
   GMAIL_USER: 'aniversestudio.av@gmail.com',
-  GMAIL_APP_PASS: 'wtml sztd bflr phox',
-  DEFAULT_FROM_EMAIL: 'Email Service <aniversestudio.av@gmail.com>',
+  GMAIL_APP_PASS: 'qbeb isde xhes heix',
+  DEFAULT_FROM_EMAIL: 'aniverse-inc <aniversestudio.av@gmail.com>',
   DEFAULT_SUBJECT: 'Notification',
 }
 
