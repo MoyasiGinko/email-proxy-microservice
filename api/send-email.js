@@ -21,7 +21,7 @@ export default async function handler(req, res) {
 
   // Security Secret check
   const secretHeader = req.headers["x-proxy-secret"];
-  const expectedSecret = "my-secret-proxy-key-123";
+  const expectedSecret = process.env.PROXY_SECRET || "my-secret-proxy-key-123";
   if (secretHeader !== expectedSecret) {
     return res.status(401).json({ error: "Unauthorized: Invalid proxy secret" });
   }
@@ -33,9 +33,9 @@ export default async function handler(req, res) {
   }
 
   try {
-    const gmailUser = "aniversestudio.av@gmail.com";
-    const gmailPass = "twgqquvhhyztpjty";
-    const fromEmail = from || "aniverse-inc <aniversestudio.av@gmail.com>";
+    const gmailUser = process.env.SMTP_USER || process.env.EMAIL_USER || "aniversestudio.av@gmail.com";
+    const gmailPass = process.env.SMTP_PASS || process.env.EMAIL_PASS || "twgqquvhhyztpjty";
+    const fromEmail = from || `aniverse-inc <${gmailUser}>`;
 
     const transporter = nodemailer.createTransport({
       service: "gmail",
